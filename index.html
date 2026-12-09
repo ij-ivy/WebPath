@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ivy Acosta's Portfolio — DMMMSU</title>
+</head>
+<body id="top">
+  <header>
+    <h1>Ivy Acosta's Portfolio</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#study-plan">Study Plan</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#register">Register</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>Hello, Web!</h2>
+      <p>I'm Ivy Acosta.</p>
+      <p>I am a student learning web development and design.</p>
+    </section>
+
+    <section id="study-plan">
+      <h2>My Study Plan</h2>
+
+      <h3>My Subjects</h3>
+      <ul>
+        <li>Web</li>
+        <li>Mobile</li>
+        <li>Software</li>
+      </ul>
+
+      <h3>My Study Steps</h3>
+      <ol>
+        <li>Taking notes.</li>
+        <li>Review my notes.</li>
+        <li>Make my activities.</li>
+      </ol>
+
+      <p>
+        <strong>Consistency matters most.</strong> A short session every day
+        works better than one long session, so <em>keep it regular</em> and
+        take breaks.
+      </p>
+    </section>
+
+    <section id="resources">
+      <h2>Resources</h2>
+
+      <p>
+        Read more on
+        <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>.
+      </p>
+
+      <figure>
+        <img
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='120'%3E%3Crect width='200' height='120' fill='%23bde0fe'/%3E%3Ccircle cx='150' cy='35' r='20' fill='%23ffd60a'/%3E%3Cpath d='M0 120 Q60 50 130 120Z' fill='%2352b788'/%3E%3C/svg%3E"
+          alt="A yellow sun in a blue sky above a green hill"
+          width="200"
+          height="120">
+        <figcaption>A simple illustration of a sunny hill.</figcaption>
+      </figure>
+
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <section id="schedule">
+      <h2>Class Schedule</h2>
+      <table>
+        <caption>Class Schedule</caption>
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mobile</td>
+            <td>Monday</td>
+            <td>8:00-9:30 AM</td>
+          </tr>
+          <tr>
+            <td>Web</td>
+            <td>Tuesday</td>
+            <td>8:00-9:00 AM</td>
+          </tr>
+          <tr>
+            <td>Software</td>
+            <td>Thursday</td>
+            <td>10:00-11:00 AM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="register">
+      <h2>Register</h2>
+      <form action="/register" method="post">
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" minlength="8" required>
+        </p>
+
+        <p>
+          <label for="section">Section</label>
+          <select id="section" name="section">
+            <option value="morning">Morning</option>
+            <option value="afternoon">Afternoon</option>
+            <option value="evening">Evening</option>
+          </select>
+        </p>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ivy Acosta. All rights reserved.</p>
+  </footer>
+</body>
+</html>
